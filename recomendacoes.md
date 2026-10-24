@@ -203,3 +203,17 @@ As entradas são adicionadas automaticamente — não é necessário editar este
 - **Por que a Maeva vai amar:** Maeva é uma criança que faz perguntas profundas, e a série trata suas dúvidas com seriedade, sem infantilizar. As canções originais têm gêneros musicais variados, de rock a jazz, dando a ela muita música para sentir e dançar. A estrutura previsível (pergunta, investigação, canção) traz segurança para o perfil TEA, e não há vilões nem violência. Atenção sensorial: o ritmo é animado, então vale começar pelos episódios mais calmos e controlar o volume.
 
 ---
+
+## 2026-10-24
+
+### 🎬 Filme: O Ursinho Pooh (2011)
+- **Onde assistir:** Disney+
+- **Resumo:** Num dia tranquilo no Bosque dos 100 Acres, o Ursinho Pooh só quer mel, mas Bisonho perdeu o rabo e os amigos embarcam numa busca cheia de palavras que saltam do livro e brincam com as páginas. É um filme curtinho, com cara de livro ilustrado vivo, aquarelas e canções suaves.
+- **Por que a Maeva vai amar:** São só 63 minutos, num ritmo calmo e sem vilões nem sustos, ideal para a sensibilidade sensorial dela. As canções originais, com voz delicada de Zooey Deschanel e composição de Robert Lopez, têm a doçura que ela sente na música. O jogo com as letras e o livro (os personagens andam sobre as palavras) é divertido para uma mente brilhante, e a amizade e o cuidado entre os amigos tocam o lado emocional dela.
+
+### 📺 Série: Muppet Babies
+- **Onde assistir:** Disney+
+- **Resumo:** Num quarto de brincar, bebês Muppets usam a imaginação para virar exploradores, artistas e músicos, e o cenário se transforma num passe de mágica a cada aventura. Cada episódio parte de um desafio pequeno e vira uma grande invenção coletiva.
+- **Por que a Maeva vai amar:** A imaginação é a verdadeira magia aqui, e as histórias respeitam a inteligência de uma criança que pensa fundo, com curiosidade, arte e música. Há canções em muitos episódios e a ideia de cada um ter seu jeito próprio de ver o mundo e ser acolhido pelo grupo conversa com a vivência dela. Observação: confirmar no Disney+ o áudio em português do Brasil.
+
+---

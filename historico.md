@@ -46,3 +46,5 @@
 - Mini Einsteins (série) — recomendado em 2026-10-03
 - Alice no País das Maravilhas (filme) — recomendado em 2026-10-17
 - Pergunte aos StoryBots (série) — recomendado em 2026-10-17
+- O Ursinho Pooh (2011) (filme) — recomendado em 2026-10-24
+- Muppet Babies (série) — recomendado em 2026-10-24
